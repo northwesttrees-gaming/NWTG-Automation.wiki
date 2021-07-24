@@ -1,3 +1,11 @@
+# OVERVIEW
+The Machine Wrench can be used to configure some blocks in the mod for some of their settings.
+
+## RECIPES
+### HOW TO CRAFT
+> #### CRAFTING TABLE
+> ![Machine Wrench Recipe](https://i.imgur.com/H8NNcd2.png)
+
 # USEAGE
 ## REMOTE ITEM TELEPORTER
 The Machine Wrench can be used on the Remote Item Teleporter (RIT) block to link the blocks together. The block uses a pull mechanic system so the block you right-click on the second time will be the one pulling the items from the other RIT block.
