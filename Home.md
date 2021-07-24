@@ -1,11 +1,14 @@
-## Welcome to the NWTG Automation wiki!
+# Welcome to the NWTG Automation wiki!
 
-### TOOL PAGES
-- [Machine Wrench]()
+## Pages
+### Item Pages
+- [Machine Wrench](https://github.com/northwesttrees-gaming/NWTG-Automation/wiki/Machine-Wrench)
 
-### MACHINE PAGES
+### Machine Pages
+- [Auto Crafting Machine](https://github.com/northwesttrees-gaming/NWTG-Automation/wiki/Auto-Crafting-Machine)
 - [Auto Farming Machine](https://github.com/northwesttrees-gaming/NWTG-Automation/wiki/Auto-Farming-Machine)
-- [Auto Crafting Machine]()
+- [Auto Item Collector Machine](https://github.com/northwesttrees-gaming/NWTG-Automation/wiki/Auto-Item-Collector-Machine)
+- [Remote Item Teleporter](https://github.com/northwesttrees-gaming/NWTG-Automation/wiki/Remote-Item-Teleporter-Machine)
 
-### OTHER PAGES
-- [Remote Item Teleporter]()
+### Other Pages
+- [Machine Block](https://github.com/northwesttrees-gaming/NWTG-Automation/wiki/Machine-Block)
