@@ -47,6 +47,7 @@ The block will harvest blocks in a (9 by 9) area on the same Y level as the mach
 | GUI name | Auto Farming Machine |
 | Material | Iron |
 | Creative tab | NWTG Automation Tab |
+| Block Sound | Metal |
 | Hardness | 5.0 |
 | Resistance | 6.0 |
 | Slipperiness | 0.6 |
