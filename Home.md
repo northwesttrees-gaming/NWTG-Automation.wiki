@@ -12,6 +12,13 @@
 > - ### OTHER
 >     -  [Machine Block](https://github.com/northwesttrees-gaming/NWTG-Automation/wiki/Machine-Block)
 
+## RECIPES
+> - ### MACHINES
+>     - [Auto Crafting Machine Recipes](https://github.com/northwesttrees-gaming/NWTG-Automation/wiki/Auto-Crafting-Machine-Recipes)
+> 
+> - ### VANILLA MINECRAFT
+>     - [Crafting Recipes](https://github.com/northwesttrees-gaming/NWTG-Automation/wiki/Crafting-Recipes)
+
 ## BUILDS
 > - ### IN DEVELOPMENT
 >     - [Major Release | v0.1.0](https://github.com/northwesttrees-gaming/NWTG-Automation/releases/tag/0.1.0)
