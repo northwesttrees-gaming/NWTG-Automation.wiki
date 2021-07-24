@@ -13,7 +13,11 @@ This block can craft things automatically on a production line scale.
 You can toggle the block on or off by right-clicking the side of the block with the light. The light will turn red when off, or green when its on.
 
 ## RECIPES
-- PAGE: [Auto Crafting Machine Recipes](https://github.com/northwesttrees-gaming/NWTG-Automation/wiki/Auto-Crafting-Machine-Recipes)
+- ### CRAFTING
+    - Crafting will happen when all of the items in the crafting grid have 2 or more items in the stack.
+
+- ### RECIPE PAGE 
+    - PAGE: [Auto Crafting Machine Recipes](https://github.com/northwesttrees-gaming/NWTG-Automation/wiki/Auto-Crafting-Machine-Recipes)
 
 # SETTINGS
 ## VISUAL SETTINGS
