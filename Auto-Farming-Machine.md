@@ -1,4 +1,4 @@
-# MECHANICS
+# OVERVIEW
 The block will harvest blocks in a (9 by 9) area on the same Y level as the machine block. After its done harvesting depending on the crop type it will replant at the starting stage once again. Right-clicking the face with the light will toggle the block on or off. Use the first slot on the left side (slot 0) to select what crops to harvest. The center slot (slot 1) will be used for seed items, and the slot on the right (slot 2) is used for main crop resources (fruit).
 
 ## RECIPES
