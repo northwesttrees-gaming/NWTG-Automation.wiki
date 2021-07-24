@@ -6,6 +6,12 @@ The block will harvest blocks in a (9 by 9) area on the same Y level as the mach
 > #### CRAFTING TABLE
 > ![Auto Farming Machine Recipe](https://i.imgur.com/Js9LlsZ.png)
 
+## TOGGLE ON/OFF
+You can toggle the block on or off by right-clicking the side of the block with the light. The light will turn red when off, or green when its on.
+
+## RIT SUPPORT
+You can place a Random Item Teleporter on top of the block to pull items from the crafting table output slot to the RIT for later use elsewhere.
+
 ## SUPPORTED CROPS
 | MODE ITEM - ( Slot 0 ) | SEEDS - ( Slot 1 ) | FRUIT - ( Slot 2 ) |
 | --- | --- | --- |
