@@ -1,5 +1,5 @@
 # WELCOME TO THE NWTG AUTOMATION WIKI!
-## WIKI PAGES
+## MOD GUIDE PAGES
 > - ### ITEMS
 >     - [Machine Wrench](https://github.com/northwesttrees-gaming/NWTG-Automation/wiki/Machine-Wrench)
 > 
@@ -12,9 +12,13 @@
 > - ### OTHER
 >     -  [Machine Block](https://github.com/northwesttrees-gaming/NWTG-Automation/wiki/Machine-Block)
 
-## RECIPES
+## RECIPES PAGES
 > - ### MACHINES
 >     - [Auto Crafting Machine Recipes](https://github.com/northwesttrees-gaming/NWTG-Automation/wiki/Auto-Crafting-Machine-Recipes)
 > 
 > - ### VANILLA MINECRAFT
 >     - [Crafting Recipes](https://github.com/northwesttrees-gaming/NWTG-Automation/wiki/Crafting-Recipes)
+
+## OTHER PAGES
+> - ### DEVELOPMENT
+>     - [Builds](https://github.com/northwesttrees-gaming/NWTG-Automation/wiki/Builds)
