@@ -9,8 +9,12 @@
 >     - [Auto Item Collector Machine](https://github.com/northwesttrees-gaming/NWTG-Automation/wiki/Auto-Item-Collector-Machine)
 >     - [Remote Item Teleporter](https://github.com/northwesttrees-gaming/NWTG-Automation/wiki/Remote-Item-Teleporter-Machine)
 > 
-> - ### OTHER
+> - ### BLOCKS
 >     -  [Machine Block](https://github.com/northwesttrees-gaming/NWTG-Automation/wiki/Machine-Block)
+> 
+> - ### OTHER
+>     -  [Tags](https://github.com/northwesttrees-gaming/NWTG-Automation/wiki/Tags)
+
 
 ## RECIPES PAGES
 > - ### MACHINES
