@@ -10,7 +10,8 @@ MC BUILD:         1.16.5
 ***
 - Added "Breaker Panel" blocks
 - Added a password screen
-- Added Auto Crafting Machine recipe for all planks types.
+- Added Auto Crafting Machine plank recipes.
+- Added Auto Crafting Machine wood slab recipes.
 - Added Breaker Panel support to the Auto Crafting Machine blocks.
 - Added Breaker Panel support to the Auto Farming Machine blocks.
 - Added Breaker Panel support to the Auto Item Collector Machine blocks.
