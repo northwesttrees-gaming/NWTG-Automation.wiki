@@ -49,15 +49,15 @@
         - forge:nwtg_automation/recipes/auto_crafting/warped_stripped_log
         - forge:nwtg_automation/recipes/auto_crafting/crimson_stripped_log
 
-    - #### WOOD SLABS - (FOR PLANK SLAB BLOCKS)
-        - forge:nwtg_automation/recipes/auto_crafting/oak_slab
-        - forge:nwtg_automation/recipes/auto_crafting/spruce_slab
-        - forge:nwtg_automation/recipes/auto_crafting/birch_slab
-        - forge:nwtg_automation/recipes/auto_crafting/jungle_slab
-        - forge:nwtg_automation/recipes/auto_crafting/acacia_slab
-        - forge:nwtg_automation/recipes/auto_crafting/dark_oak_slab
-        - forge:nwtg_automation/recipes/auto_crafting/warped_slab
-        - forge:nwtg_automation/recipes/auto_crafting/crimson_slab
+    - #### WOOD PLANK - (FOR WOOD PLANK)
+        - forge:nwtg_automation/recipes/auto_crafting/oak_plank
+        - forge:nwtg_automation/recipes/auto_crafting/spruce_plank
+        - forge:nwtg_automation/recipes/auto_crafting/birch_plank
+        - forge:nwtg_automation/recipes/auto_crafting/jungle_plank
+        - forge:nwtg_automation/recipes/auto_crafting/acacia_plank
+        - forge:nwtg_automation/recipes/auto_crafting/dark_oak_plank
+        - forge:nwtg_automation/recipes/auto_crafting/warped_plank
+        - forge:nwtg_automation/recipes/auto_crafting/crimson_plank
 
     - #### CROPS - (FARMING RESOURCES)
         - forge:nwtg_automation/recipes/auto_crafting/pumpkin
