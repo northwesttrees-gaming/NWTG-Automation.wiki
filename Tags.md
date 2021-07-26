@@ -20,25 +20,35 @@
 
 - ### RECIPES ITEMS
     - #### LOGS
-        - forge:nwtg_automation/items/recipes/auto_crafting_machine/oak_log
-        - forge:nwtg_automation/items/recipes/auto_crafting_machine/spruce_log
-        - forge:nwtg_automation/items/recipes/auto_crafting_machine/birch_log
-        - forge:nwtg_automation/items/recipes/auto_crafting_machine/jungle_log
-        - forge:nwtg_automation/items/recipes/auto_crafting_machine/acacia_log
-        - forge:nwtg_automation/items/recipes/auto_crafting_machine/dark_oak_log
-        - forge:nwtg_automation/items/recipes/auto_crafting_machine/warped_log
-        - forge:nwtg_automation/items/recipes/auto_crafting_machine/crimson_log
+        - forge:nwtg_automation/recipes/auto_crafting/oak_log
+        - forge:nwtg_automation/recipes/auto_crafting/spruce_log
+        - forge:nwtg_automation/recipes/auto_crafting/birch_log
+        - forge:nwtg_automation/recipes/auto_crafting/jungle_log
+        - forge:nwtg_automation/recipes/auto_crafting/acacia_log
+        - forge:nwtg_automation/recipes/auto_crafting/dark_oak_log
+        - forge:nwtg_automation/recipes/auto_crafting/warped_log
+        - forge:nwtg_automation/recipes/auto_crafting/crimson_log
+
+    - #### WOOD SLABS
+        - forge:nwtg_automation/recipes/auto_crafting/oak_slab
+        - forge:nwtg_automation/recipes/auto_crafting/spruce_slab
+        - forge:nwtg_automation/recipes/auto_crafting/birch_slab
+        - forge:nwtg_automation/recipes/auto_crafting/jungle_slab
+        - forge:nwtg_automation/recipes/auto_crafting/acacia_slab
+        - forge:nwtg_automation/recipes/auto_crafting/dark_oak_slab
+        - forge:nwtg_automation/recipes/auto_crafting/warped_slab
+        - forge:nwtg_automation/recipes/auto_crafting/crimson_slab
 
     - #### CROPS
-        - forge:nwtg_automation/items/recipes/auto_crafting_machine/pumpkin
-        - forge:nwtg_automation/items/recipes/auto_crafting_machine/sugarcane
-        - forge:nwtg_automation/items/recipes/auto_crafting_machine/wheat
+        - forge:nwtg_automation/recipes/auto_crafting/pumpkin
+        - forge:nwtg_automation/recipes/auto_crafting/sugarcane
+        - forge:nwtg_automation/recipes/auto_crafting/wheat
 
     - #### ANIMALS
-        - forge:nwtg_automation/items/recipes/auto_crafting_machine/egg
+        - forge:nwtg_automation/recipes/auto_crafting/egg
 
     - #### RESOURCES
-        - forge:nwtg_automation/items/recipes/auto_crafting_machine/sugar
+        - forge:nwtg_automation/recipes/auto_crafting/sugar
 
 ## AUTO FARMING MACHINE
 - ### AUTO FARMING MACHINE
