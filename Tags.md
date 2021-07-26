@@ -5,6 +5,12 @@
     - forge:nwtg_automation/blocks/auto_crafting_machine_off
     - forge:nwtg_automation/blocks/auto_crafting_machine_on
 
+## AUTO FARMING MACHINE
+- ### AUTO FARMING MACHINE
+    - forge:nwtg_automation/blocks/auto_farming_machine
+    - forge:nwtg_automation/blocks/auto_farming_machine_off
+    - forge:nwtg_automation/blocks/auto_farming_machine_on
+
 # ITEMS
 ## AUTO CRAFTING MACHINE
 - ### AUTO CRAFTING MACHINE
@@ -33,3 +39,9 @@
 
     - #### RESOURCES
         - forge:nwtg_automation/items/recipes/auto_crafting_machine/sugar
+
+## AUTO FARMING MACHINE
+- ### AUTO FARMING MACHINE
+    - forge:nwtg_automation/items/auto_farming_machine
+    - forge:nwtg_automation/items/auto_farming_machine_off
+    - forge:nwtg_automation/items/auto_farming_machine_on
