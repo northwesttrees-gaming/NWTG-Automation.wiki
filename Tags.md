@@ -19,7 +19,17 @@
     - forge:nwtg_automation/items/auto_crafting_machine_on
 
 - ### RECIPES ITEMS
-    - #### LOGS
+    - #### LOGS - (GROUPS ALL LOG TYPES)
+        - forge:nwtg_automation/recipes/auto_crafting/oak_logs
+        - forge:nwtg_automation/recipes/auto_crafting/spruce_logs
+        - forge:nwtg_automation/recipes/auto_crafting/birch_logs
+        - forge:nwtg_automation/recipes/auto_crafting/jungle_logs
+        - forge:nwtg_automation/recipes/auto_crafting/acacia_logs
+        - forge:nwtg_automation/recipes/auto_crafting/dark_oak_logs
+        - forge:nwtg_automation/recipes/auto_crafting/warped_logs
+        - forge:nwtg_automation/recipes/auto_crafting/crimson_logs
+
+    - #### LOG - (FOR LOG BLOCKS)
         - forge:nwtg_automation/recipes/auto_crafting/oak_log
         - forge:nwtg_automation/recipes/auto_crafting/spruce_log
         - forge:nwtg_automation/recipes/auto_crafting/birch_log
@@ -29,7 +39,17 @@
         - forge:nwtg_automation/recipes/auto_crafting/warped_log
         - forge:nwtg_automation/recipes/auto_crafting/crimson_log
 
-    - #### WOOD SLABS
+    - #### STRIPPED LOG - (FOR STRIPPED LOG BLOCKS)
+        - forge:nwtg_automation/recipes/auto_crafting/oak_stripped_log
+        - forge:nwtg_automation/recipes/auto_crafting/spruce_stripped_log
+        - forge:nwtg_automation/recipes/auto_crafting/birch_stripped_log
+        - forge:nwtg_automation/recipes/auto_crafting/jungle_stripped_log
+        - forge:nwtg_automation/recipes/auto_crafting/acacia_stripped_log
+        - forge:nwtg_automation/recipes/auto_crafting/dark_oak_stripped_log
+        - forge:nwtg_automation/recipes/auto_crafting/warped_stripped_log
+        - forge:nwtg_automation/recipes/auto_crafting/crimson_stripped_log
+
+    - #### WOOD SLABS - (FOR PLANK SLAB BLOCKS)
         - forge:nwtg_automation/recipes/auto_crafting/oak_slab
         - forge:nwtg_automation/recipes/auto_crafting/spruce_slab
         - forge:nwtg_automation/recipes/auto_crafting/birch_slab
@@ -39,15 +59,15 @@
         - forge:nwtg_automation/recipes/auto_crafting/warped_slab
         - forge:nwtg_automation/recipes/auto_crafting/crimson_slab
 
-    - #### CROPS
+    - #### CROPS - (FARMING RESOURCES)
         - forge:nwtg_automation/recipes/auto_crafting/pumpkin
         - forge:nwtg_automation/recipes/auto_crafting/sugarcane
         - forge:nwtg_automation/recipes/auto_crafting/wheat
 
-    - #### ANIMALS
+    - #### ANIMALS - (AINMAL RESOURCES)
         - forge:nwtg_automation/recipes/auto_crafting/egg
 
-    - #### RESOURCES
+    - #### RESOURCES - (OTHER RESOURCES)
         - forge:nwtg_automation/recipes/auto_crafting/sugar
 
 ## AUTO FARMING MACHINE
