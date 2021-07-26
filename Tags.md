@@ -9,6 +9,8 @@
 ## AUTO CRAFTING MACHINE
 - ### AUTO CRAFTING MACHINE
     - forge:nwtg_automation/items/auto_crafting_machine
+    - forge:nwtg_automation/items/auto_crafting_machine_off
+    - forge:nwtg_automation/items/auto_crafting_machine_on
 
 - ### RECIPES ITEMS
     - #### LOGS
