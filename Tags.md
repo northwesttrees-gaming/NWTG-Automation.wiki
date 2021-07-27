@@ -142,7 +142,6 @@
 ## VANILLA ITEMS
 - ### CRAFTING
     - forge:nwtg_automation/items/iron_ingot
-    - forge:nwtg_automation/items/red_dye
     - forge:nwtg_automation/items/compass
     - forge:nwtg_automation/items/crafting_table
     - forge:nwtg_automation/items/dispenser
@@ -151,3 +150,4 @@
     - forge:nwtg_automation/items/lever
     - forge:nwtg_automation/items/observer
     - forge:nwtg_automation/items/redstone
+    - forge:nwtg_automation/items/red_dye
