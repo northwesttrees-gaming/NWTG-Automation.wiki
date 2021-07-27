@@ -21,8 +21,12 @@ These are the controls for the Remote Item Teleporter block for the wrench.
 | `Right-click` | `True` | `Adds saved location to the R.I.T block` `Removed saved location from the wrench`  |
 
 ## TAGS
-### BLOCK TAGS
+### ELEMENT TAGS (BLOCK)
 - forge:nwtg_automation/blocks/remote_item_teleporter
 
-### ITEM TAGS
+### ELEMENT TAGS (ITEM)
 - forge:nwtg_automation/items/remote_item_teleporter
+
+### CRAFTING TABLE TAGS (ITEM)
+- forge:nwtg_automation/items/iron_ingot
+- forge:nwtg_automation/items/red_dye
