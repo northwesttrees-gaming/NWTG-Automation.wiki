@@ -19,3 +19,10 @@ These are the controls for the Remote Item Teleporter block for the wrench.
 | `Right-click` + `Sneaking` | `True` | `Removes saved location from the wrench` |
 | `Right-click` | `False` | `Saves location of the R.I.T block to the wrench` |
 | `Right-click` | `True` | `Adds saved location to the R.I.T block` `Removed saved location from the wrench`  |
+
+## TAGS
+### BLOCK TAGS
+- forge:nwtg_automation/blocks/remote_item_teleporter
+
+### ITEM TAGS
+- forge:nwtg_automation/items/remote_item_teleporter
