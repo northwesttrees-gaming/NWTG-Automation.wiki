@@ -26,3 +26,4 @@ MC BUILD:         1.16.5
 - It's now possible to unlock recipes by obtaining items.
 - Owners of Breaker Panel blocks can Sneak and right-click Breaker Panels to access the password settings screen.
 - The "Auto Crafting Machine" now uses it's own textures.
+- Fixed some crops not harvesting/planting.
