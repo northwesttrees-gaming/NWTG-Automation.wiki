@@ -11,6 +11,26 @@
     - forge:nwtg_automation/blocks/auto_farming_machine_off
     - forge:nwtg_automation/blocks/auto_farming_machine_on
 
+## AUTO ITEM COLLECTOR MACHINE
+- ### AUTO ITEM COLLECTOR MACHINE
+    - forge:nwtg_automation/blocks/auto_item_collector_machine
+    - forge:nwtg_automation/blocks/auto_item_collector_machine_off
+    - forge:nwtg_automation/blocks/auto_item_collector_machine_on
+
+## BREAKER PANEL
+- ### BREAKER PANEL
+    - forge:nwtg_automation/blocks/breaker_panel
+    - forge:nwtg_automation/blocks/breaker_panel_off
+    - forge:nwtg_automation/blocks/breaker_panel_on
+
+## MACHINE BLOCK
+- ### MACHINE BLOCK
+    - forge:nwtg_automation/blocks/machine_block
+
+## REMOTE ITEM TELEPORTER
+- ### REMOTE ITEM TELEPORTER
+    - forge:nwtg_automation/blocks/remote_item_teleporter
+
 # ITEMS
 ## AUTO CRAFTING MACHINE
 - ### AUTO CRAFTING MACHINE
@@ -62,6 +82,24 @@
     - #### WOOD PLANK - (FOR ALL PLANK TYPES)
         - forge:nwtg_automation/recipes/auto_crafting/wood_planks
 
+    - #### LEAF - (SPECIFIC LEAF TAGS)
+        - forge:nwtg_automation/recipes/auto_crafting/oak_leaf
+        - forge:nwtg_automation/recipes/auto_crafting/spruce_leaf
+        - forge:nwtg_automation/recipes/auto_crafting/birch_leaf
+        - forge:nwtg_automation/recipes/auto_crafting/jungle_leaf
+        - forge:nwtg_automation/recipes/auto_crafting/acacia_leaf
+        - forge:nwtg_automation/recipes/auto_crafting/dark_oak_leaf
+
+    - #### LEAVES - (ALL LEAVES TAG)
+        - forge:nwtg_automation/recipes/auto_crafting/leaves
+
+    - #### WART BLOCK - (SPECIFIC WART BLOCK TAGS)
+        - forge:nwtg_automation/recipes/auto_crafting/warped_wart_block
+        - forge:nwtg_automation/recipes/auto_crafting/nether_wart_block
+
+    - #### WART BLOCKS - (ALL WART BLOCK TAGS)
+        - forge:nwtg_automation/recipes/auto_crafting/wart_blocks
+
     - #### CROPS - (FARMING RESOURCES)
         - forge:nwtg_automation/recipes/auto_crafting/pumpkin
         - forge:nwtg_automation/recipes/auto_crafting/sugarcane
@@ -80,3 +118,36 @@
     - forge:nwtg_automation/items/auto_farming_machine
     - forge:nwtg_automation/items/auto_farming_machine_off
     - forge:nwtg_automation/items/auto_farming_machine_on
+
+## AUTO ITEM COLLECTOR MACHINE
+- ### AUTO ITEM COLLECTOR MACHINE
+    - forge:nwtg_automation/items/auto_item_collector_machine
+    - forge:nwtg_automation/items/auto_item_collector_machine_off
+    - forge:nwtg_automation/items/auto_item_collector_machine_on
+
+## BREAKER PANEL
+- ### BREAKER PANEL
+    - forge:nwtg_automation/items/breaker_panel
+    - forge:nwtg_automation/items/breaker_panel_off
+    - forge:nwtg_automation/items/breaker_panel_on
+
+## MACHINE BLOCK
+- ### MACHINE BLOCK
+    - forge:nwtg_automation/items/machine_block
+
+## REMOTE ITEM TELEPORTER
+- ### REMOTE ITEM TELEPORTER
+    - forge:nwtg_automation/items/remote_item_teleporter
+
+## VANILLA ITEMS
+- ### CRAFTING
+    - forge:nwtg_automation/items/iron_ingot
+    - forge:nwtg_automation/items/red_dye
+    - forge:nwtg_automation/items/compass
+    - forge:nwtg_automation/items/crafting_table
+    - forge:nwtg_automation/items/dispenser
+    - forge:nwtg_automation/items/hoes
+    - forge:nwtg_automation/items/hopper
+    - forge:nwtg_automation/items/lever
+    - forge:nwtg_automation/items/observer
+    - forge:nwtg_automation/items/redstone
