@@ -59,6 +59,9 @@
         - forge:nwtg_automation/recipes/auto_crafting/warped_plank
         - forge:nwtg_automation/recipes/auto_crafting/crimson_plank
 
+    - #### WOOD PLANK - (FOR ALL PLANK TYPES)
+        - forge:nwtg_automation/recipes/auto_crafting/wood_planks
+
     - #### CROPS - (FARMING RESOURCES)
         - forge:nwtg_automation/recipes/auto_crafting/pumpkin
         - forge:nwtg_automation/recipes/auto_crafting/sugarcane
@@ -69,6 +72,8 @@
 
     - #### RESOURCES - (OTHER RESOURCES)
         - forge:nwtg_automation/recipes/auto_crafting/sugar
+        - forge:nwtg_automation/recipes/auto_crafting/bamboo
+        - forge:nwtg_automation/recipes/auto_crafting/stick
 
 ## AUTO FARMING MACHINE
 - ### AUTO FARMING MACHINE
