@@ -15,15 +15,20 @@ MC BUILD:         1.16.5
 - Added Breaker Panel support to the Auto Crafting Machine blocks.
 - Added Breaker Panel support to the Auto Farming Machine blocks.
 - Added Breaker Panel support to the Auto Item Collector Machine blocks.
+- Added Grass Block Slab Lower block.
+- Added Grass Block Slab recipes.
+- Added Grass Block Slab Upper block.
 - Added more Tags for cross mod support.
 - Added resources for the Breaker Panel blocks.
 - Auto Crafting Machine blocks now have "Owner" nbt tags.
 - Auto Crafting Machine recipe crafting items now use TAGS for cross mod support.
+- Auto Crafting Machine now uses its own textures.
 - Auto Farming Machine blocks now have "Owner" nbt tags.
+- Auto Farming Machine now has its own textures.
 - Auto Item Collector Machine blocks now have "Owner" nbt tags
 - Breaker Panel blocks now have "Owner" nbt tags.
 - Breaker Panel blocks now use a ownership system.
 - It's now possible to unlock recipes by obtaining items.
 - Owners of Breaker Panel blocks can Sneak and right-click Breaker Panels to access the password settings screen.
-- The "Auto Crafting Machine" now uses it's own textures.
+- The Remote Item Teleporter now has a cube on the side boundary box to prevent entitles from getting on top and ruining crops.
 - Fixed some crops not harvesting/planting.
