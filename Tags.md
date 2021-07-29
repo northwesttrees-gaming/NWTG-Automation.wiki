@@ -17,11 +17,23 @@
     - forge:nwtg_automation/blocks/auto_item_collector_machine_off
     - forge:nwtg_automation/blocks/auto_item_collector_machine_on
 
+## AUTO TREE FARM MACHINE
+- ### AUTO TREE FARM MACHINE
+    - forge:nwtg_automation/blocks/auto_tree_farm_machine
+    - forge:nwtg_automation/blocks/auto_tree_farm_machine_off
+    - forge:nwtg_automation/blocks/auto_tree_farm_machine_on
+
 ## BREAKER PANEL
 - ### BREAKER PANEL
     - forge:nwtg_automation/blocks/breaker_panel
     - forge:nwtg_automation/blocks/breaker_panel_off
     - forge:nwtg_automation/blocks/breaker_panel_on
+
+## GRASS BLOCK SLABS
+- ### GRASS BLOCK SLABS
+    - forge:nwtg_automation/blocks/grass_block_slabs
+    - forge:nwtg_automation/blocks/grass_block_slabs_lower
+    - forge:nwtg_automation/blocks/grass_block_slabs_upper
 
 ## MACHINE BLOCK
 - ### MACHINE BLOCK
@@ -125,11 +137,23 @@
     - forge:nwtg_automation/items/auto_item_collector_machine_off
     - forge:nwtg_automation/items/auto_item_collector_machine_on
 
+## AUTO TREE FARM MACHINE
+- ### AUTO TREE FARM MACHINE
+    - forge:nwtg_automation/items/auto_tree_farm_machine
+    - forge:nwtg_automation/items/auto_tree_farm_machine_off
+    - forge:nwtg_automation/items/auto_tree_farm_machine_on
+
 ## BREAKER PANEL
 - ### BREAKER PANEL
     - forge:nwtg_automation/items/breaker_panel
     - forge:nwtg_automation/items/breaker_panel_off
     - forge:nwtg_automation/items/breaker_panel_on
+
+## GRASS BLOCK SLABS
+- ### GRASS BLOCK SLABS
+    - forge:nwtg_automation/items/grass_block_slabs
+    - forge:nwtg_automation/items/grass_block_slabs_lower
+    - forge:nwtg_automation/items/grass_block_slabs_upper
 
 ## MACHINE BLOCK
 - ### MACHINE BLOCK
