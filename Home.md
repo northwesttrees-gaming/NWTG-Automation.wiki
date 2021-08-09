@@ -12,8 +12,9 @@
 > - ### BLOCKS
 >     -  [Machine Block](https://github.com/northwesttrees-gaming/NWTG-Automation/wiki/Machine-Block)
 > 
-> - ### OTHER
->     -  [Tags](https://github.com/northwesttrees-gaming/NWTG-Automation/wiki/Tags)
+> - ### TAGS
+>     -  [Tag Index](https://github.com/northwesttrees-gaming/NWTG-Automation/wiki/Tags)
+>     -  [Auto Crafting Machine Tags](https://github.com/northwesttrees-gaming/NWTG-Automation/wiki/Auto-Crafting-Machine-Tags)
 
 
 ## RECIPES PAGES
