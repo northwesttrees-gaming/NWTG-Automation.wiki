@@ -3,6 +3,8 @@ You can find more information about the Auto Crafting Machine [here](https://git
 Crafting will happen when all of the items in the crafting grid have 2 or more items in the stack.
 
 # RECIPES
+> [|| FOOD RECIPES ||](https://github.com/northwesttrees-gaming/NWTG-Automation/wiki/Auto-Crafting-Machine-Recipes#food-recipes)    
+> [|| WOOD RECIPES ||](https://github.com/northwesttrees-gaming/NWTG-Automation/wiki/Auto-Crafting-Machine-Recipes#wood-recipes)    
 
 ## FOOD RECIPES
 > [|| RECIPES ||](https://github.com/northwesttrees-gaming/NWTG-Automation/wiki/Auto-Crafting-Machine-Recipes#recipes)
@@ -66,7 +68,38 @@ Crafting will happen when all of the items in the crafting grid have 2 or more i
 | 0 | 0 | 0 |
 
 ## WOOD RECIPES
+> [|| RECIPES ||](https://github.com/northwesttrees-gaming/NWTG-Automation/wiki/Auto-Crafting-Machine-Recipes#recipes)
+- [PLANKS](https://github.com/northwesttrees-gaming/NWTG-Automation/wiki/Auto-Crafting-Machine-Recipes#planks)
+- [SAPPLINGS](https://github.com/northwesttrees-gaming/NWTG-Automation/wiki/Auto-Crafting-Machine-Recipes#sapplings)
+- [STICKS](https://github.com/northwesttrees-gaming/NWTG-Automation/wiki/Auto-Crafting-Machine-Recipes#sticks)
+- [WOOD BOATS](https://github.com/northwesttrees-gaming/NWTG-Automation/wiki/Auto-Crafting-Machine-Recipes#wood-boats)
+- [WOOD BUTTONS](https://github.com/northwesttrees-gaming/NWTG-Automation/wiki/Auto-Crafting-Machine-Recipes#wood-buttons)
+- [WOOD DOORS](https://github.com/northwesttrees-gaming/NWTG-Automation/wiki/Auto-Crafting-Machine-Recipes#wood-doors)
+- [WOOD FENCES](https://github.com/northwesttrees-gaming/NWTG-Automation/wiki/Auto-Crafting-Machine-Recipes#wood-fence)
+- [WOOD FENCE GATES](https://github.com/northwesttrees-gaming/NWTG-Automation/wiki/Auto-Crafting-Machine-Recipes#wood-fence-gate)
+- [WOOD LADDERS](https://github.com/northwesttrees-gaming/NWTG-Automation/wiki/Auto-Crafting-Machine-Recipes#wood-ladders)
+- [WOOD PRESURE PLATES](https://github.com/northwesttrees-gaming/NWTG-Automation/wiki/Auto-Crafting-Machine-Recipes#wood-pressur-plates)
+- [WOOD SIGNS](https://github.com/northwesttrees-gaming/NWTG-Automation/wiki/Auto-Crafting-Machine-Recipes#wood-signs)
+- [WOOD SLABS](https://github.com/northwesttrees-gaming/NWTG-Automation/wiki/Auto-Crafting-Machine-Recipes#wood-slabs)
+- [WOOD STAIRS](https://github.com/northwesttrees-gaming/NWTG-Automation/wiki/Auto-Crafting-Machine-Recipes#wood-stairs)
+- [WOOD TRAPDOORS](https://github.com/northwesttrees-gaming/NWTG-Automation/wiki/Auto-Crafting-Machine-Recipes#wood-trapdoors)
+### PLANKS
+> [|| WOOD RECIPES ||](https://github.com/northwesttrees-gaming/NWTG-Automation/wiki/Auto-Crafting-Machine-Recipes#wood-recipes)    
+> Works with all slots.    
+> Supports all wood types.    
+> Logs where added in 0.2.0.    
+> Wood where added in 0.3.0.
+- #0 AIR
+- #1 LOG / WOOD
+
+| Slots | Slots | Slots |
+| --- | --- | --- |
+| 0 | 0 | 0 |
+| 0 | 1 | 0 |
+| 0 | 0 | 0 |
+
 ### SAPPLINGS
+> [|| WOOD RECIPES ||](https://github.com/northwesttrees-gaming/NWTG-Automation/wiki/Auto-Crafting-Machine-Recipes#wood-recipes)    
 > Works with all slots.    
 > Supports all leave/wart types.    
 > Logs where added in 0.2.0.
@@ -80,6 +113,7 @@ Crafting will happen when all of the items in the crafting grid have 2 or more i
 | 0 | 0 | 0 |
 
 ### STICKS
+> [|| WOOD RECIPES ||](https://github.com/northwesttrees-gaming/NWTG-Automation/wiki/Auto-Crafting-Machine-Recipes#wood-recipes)    
 > Works with all six patterns.    
 > Supports all wood types.    
 > Logs where added in 0.2.0.
@@ -93,6 +127,7 @@ Crafting will happen when all of the items in the crafting grid have 2 or more i
 | 0 | 1 | 0 |
 
 ### WOOD BOATS
+> [|| WOOD RECIPES ||](https://github.com/northwesttrees-gaming/NWTG-Automation/wiki/Auto-Crafting-Machine-Recipes#wood-recipes)    
 > Works with both lower/upper sides.    
 > Supports all wood types.    
 > Logs where added in 0.2.0.
@@ -106,6 +141,7 @@ Crafting will happen when all of the items in the crafting grid have 2 or more i
 | 1 | 1 | 1 |
 
 ### WOOD BUTTONS
+> [|| WOOD RECIPES ||](https://github.com/northwesttrees-gaming/NWTG-Automation/wiki/Auto-Crafting-Machine-Recipes#wood-recipes)    
 > Works with all slots.    
 > Supports all wood types.    
 > Logs where added in 0.2.0.
@@ -119,6 +155,7 @@ Crafting will happen when all of the items in the crafting grid have 2 or more i
 | 0 | 0 | 0 |
 
 ### WOOD DOORS
+> [|| WOOD RECIPES ||](https://github.com/northwesttrees-gaming/NWTG-Automation/wiki/Auto-Crafting-Machine-Recipes#wood-recipes)    
 > Works with both sides.    
 > Supports all wood types.    
 > Logs where added in 0.2.0.
@@ -132,6 +169,7 @@ Crafting will happen when all of the items in the crafting grid have 2 or more i
 | 1 | 1 | 0 |
 
 ### WOOD FENCE
+> [|| WOOD RECIPES ||](https://github.com/northwesttrees-gaming/NWTG-Automation/wiki/Auto-Crafting-Machine-Recipes#wood-recipes)    
 > Works with both lower/upper sides.    
 > Supports all wood types.    
 > Logs where added in 0.2.0.
@@ -146,6 +184,7 @@ Crafting will happen when all of the items in the crafting grid have 2 or more i
 | 1 | 2 | 1 |
 
 ### WOOD FENCE GATE
+> [|| WOOD RECIPES ||](https://github.com/northwesttrees-gaming/NWTG-Automation/wiki/Auto-Crafting-Machine-Recipes#wood-recipes)    
 > Works with both lower/upper sides.    
 > Supports all wood types.    
 > Logs where added in 0.2.0.
@@ -160,6 +199,7 @@ Crafting will happen when all of the items in the crafting grid have 2 or more i
 | 2 | 1 | 2 |
 
 ### WOOD LADDERS
+> [|| WOOD RECIPES ||](https://github.com/northwesttrees-gaming/NWTG-Automation/wiki/Auto-Crafting-Machine-Recipes#wood-recipes)    
 > Works with all slots.    
 > Logs where added in 0.3.0.
 - #0 AIR
@@ -171,21 +211,10 @@ Crafting will happen when all of the items in the crafting grid have 2 or more i
 | 1 | 1 | 1 |
 | 1 | 0 | 1 |
 
-### PLANKS
-> Works with all slots.    
-> Supports all wood types.    
-> Logs where added in 0.2.0.    
-> Wood where added in 0.3.0.
-- #0 AIR
-- #1 LOG / WOOD
 
-| Slots | Slots | Slots |
-| --- | --- | --- |
-| 0 | 0 | 0 |
-| 0 | 1 | 0 |
-| 0 | 0 | 0 |
 
 ### WOOD PRESSUR PLATES
+> [|| WOOD RECIPES ||](https://github.com/northwesttrees-gaming/NWTG-Automation/wiki/Auto-Crafting-Machine-Recipes#wood-recipes)    
 > Works with all six patterns.    
 > Supports all wood types.    
 > Logs where added in 0.2.0.
@@ -198,7 +227,8 @@ Crafting will happen when all of the items in the crafting grid have 2 or more i
 | 0 | 0 | 0 |
 | 1 | 1 | 0 |
 
-### WOOD SIGNS  
+### WOOD SIGNS
+> [|| WOOD RECIPES ||](https://github.com/northwesttrees-gaming/NWTG-Automation/wiki/Auto-Crafting-Machine-Recipes#wood-recipes)    
 > Supports all wood types.    
 > Logs where added in 0.2.0.
 - #0 AIR
@@ -212,6 +242,7 @@ Crafting will happen when all of the items in the crafting grid have 2 or more i
 | 0 | 2 | 0 |
 
 ### WOOD SLABS
+> [|| WOOD RECIPES ||](https://github.com/northwesttrees-gaming/NWTG-Automation/wiki/Auto-Crafting-Machine-Recipes#wood-recipes)    
 > Works with all rows.    
 > Supports all wood types.    
 > Logs where added in 0.2.0.
@@ -225,6 +256,7 @@ Crafting will happen when all of the items in the crafting grid have 2 or more i
 | 1 | 1 | 1 |
 
 ### WOOD STAIRS
+> [|| WOOD RECIPES ||](https://github.com/northwesttrees-gaming/NWTG-Automation/wiki/Auto-Crafting-Machine-Recipes#wood-recipes)    
 > Supports all wood types.    
 > Logs where added in 0.2.0.
 - #0 AIR
@@ -237,6 +269,7 @@ Crafting will happen when all of the items in the crafting grid have 2 or more i
 | 1 | 1 | 1 |
 
 ### WOOD TRAPDOORS
+> [|| WOOD RECIPES ||](https://github.com/northwesttrees-gaming/NWTG-Automation/wiki/Auto-Crafting-Machine-Recipes#wood-recipes)    
 > Works with both lower/upper sides.    
 > Supports all wood types.    
 > Logs where added in 0.2.0.
