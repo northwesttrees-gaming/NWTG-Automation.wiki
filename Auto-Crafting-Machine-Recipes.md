@@ -3,8 +3,15 @@ You can find more information about the Auto Crafting Machine [here](https://git
 Crafting will happen when all of the items in the crafting grid have 2 or more items in the stack.
 
 # RECIPES
+
 ## FOOD RECIPES
+> [|| RECIPES ||](https://github.com/northwesttrees-gaming/NWTG-Automation/wiki/Auto-Crafting-Machine-Recipes#recipes)
+- [BREAD](https://github.com/northwesttrees-gaming/NWTG-Automation/wiki/Auto-Crafting-Machine-Recipes#bread)
+- [COOKIES](https://github.com/northwesttrees-gaming/NWTG-Automation/wiki/Auto-Crafting-Machine-Recipes#cookies)
+- [PUMPKIN PIE](https://github.com/northwesttrees-gaming/NWTG-Automation/wiki/Auto-Crafting-Machine-Recipes#pumpkin-pie)
+- [SUGAR](https://github.com/northwesttrees-gaming/NWTG-Automation/wiki/Auto-Crafting-Machine-Recipes#sugar)
 ### BREAD
+> [|| FOOD RECIPES ||](https://github.com/northwesttrees-gaming/NWTG-Automation/wiki/Auto-Crafting-Machine-Recipes#food-recipes)    
 > Works with all three rows.    
 > Added in 0.1.0
 - #0 AIR
@@ -17,6 +24,7 @@ Crafting will happen when all of the items in the crafting grid have 2 or more i
 | 0 | 0 | 0 |
 
 ### COOKIES
+> [|| FOOD RECIPES ||](https://github.com/northwesttrees-gaming/NWTG-Automation/wiki/Auto-Crafting-Machine-Recipes#food-recipes)    
 > Works with all three rows.    
 > Added in 0.3.0.
 - #0 AIR
@@ -30,6 +38,7 @@ Crafting will happen when all of the items in the crafting grid have 2 or more i
 | 0 | 0 | 0 |
 
 ### PUMPKIN PIE
+> [|| FOOD RECIPES ||](https://github.com/northwesttrees-gaming/NWTG-Automation/wiki/Auto-Crafting-Machine-Recipes#food-recipes)    
 > Works with all four corners.    
 > Added in 0.1.0.
 - #0 AIR
@@ -44,6 +53,7 @@ Crafting will happen when all of the items in the crafting grid have 2 or more i
 | 0 | 0 | 0 |
 
 ### SUGAR
+> [|| FOOD RECIPES ||](https://github.com/northwesttrees-gaming/NWTG-Automation/wiki/Auto-Crafting-Machine-Recipes#food-recipes)    
 > Works with all slots.    
 > Added in 0.1.0.
 - #0 AIR
@@ -56,71 +66,18 @@ Crafting will happen when all of the items in the crafting grid have 2 or more i
 | 0 | 0 | 0 |
 
 ## WOOD RECIPES
-### PLANKS
+### SAPPLINGS
 > Works with all slots.    
-> Supports all wood types.    
-> Logs where added in 0.2.0.    
-> Wood where added in 0.3.0.
+> Supports all leave/wart types.    
+> Logs where added in 0.2.0.
 - #0 AIR
-- #1 LOG / WOOD
+- #1 LEAVES / WART BLOCKS
 
 | Slots | Slots | Slots |
 | --- | --- | --- |
 | 0 | 0 | 0 |
 | 0 | 1 | 0 |
 | 0 | 0 | 0 |
-
-### BUTTONS
-> Works with all slots.    
-> Supports all wood types.    
-> Logs where added in 0.2.0.
-- #0 AIR
-- #1 PLANKS
-
-| Slots | Slots | Slots |
-| --- | --- | --- |
-| 0 | 0 | 0 |
-| 0 | 1 | 0 |
-| 0 | 0 | 0 |
-
-### DOORS
-> Works with both sides.    
-> Supports all wood types.    
-> Logs where added in 0.2.0.
-- #0 AIR
-- #1 PLANKS
-
-| Slots | Slots | Slots |
-| --- | --- | --- |
-| 1 | 1 | 0 |
-| 1 | 1 | 0 |
-| 1 | 1 | 0 |
-
-### TRAPDOORS
-> Works with both lower/upper sides.    
-> Supports all wood types.    
-> Logs where added in 0.2.0.
-- #0 AIR
-- #1 PLANKS
-
-| Slots | Slots | Slots |
-| --- | --- | --- |
-| 0 | 0 | 0 |
-| 1 | 1 | 1 |
-| 1 | 1 | 1 |
-
-### BOATS
-> Works with both lower/upper sides.    
-> Supports all wood types.    
-> Logs where added in 0.2.0.
-- #0 AIR
-- #1 PLANKS
-
-| Slots | Slots | Slots |
-| --- | --- | --- |
-| 0 | 0 | 0 |
-| 1 | 0 | 1 |
-| 1 | 1 | 1 |
 
 ### STICKS
 > Works with all six patterns.    
@@ -135,8 +92,8 @@ Crafting will happen when all of the items in the crafting grid have 2 or more i
 | 0 | 1 | 0 |
 | 0 | 1 | 0 |
 
-### WOOD PRESSUR PLATES
-> Works with all six patterns.    
+### WOOD BOATS
+> Works with both lower/upper sides.    
 > Supports all wood types.    
 > Logs where added in 0.2.0.
 - #0 AIR
@@ -145,23 +102,11 @@ Crafting will happen when all of the items in the crafting grid have 2 or more i
 | Slots | Slots | Slots |
 | --- | --- | --- |
 | 0 | 0 | 0 |
-| 0 | 0 | 0 |
-| 1 | 1 | 0 |
-
-### WOOD SLABS
-> Works with all rows.    
-> Supports all wood types.    
-> Logs where added in 0.2.0.
-- #0 AIR
-- #1 PLANKS
-
-| Slots | Slots | Slots |
-| --- | --- | --- |
-| 0 | 0 | 0 |
-| 0 | 0 | 0 |
+| 1 | 0 | 1 |
 | 1 | 1 | 1 |
 
-### WOOD STAIRS
+### WOOD BUTTONS
+> Works with all slots.    
 > Supports all wood types.    
 > Logs where added in 0.2.0.
 - #0 AIR
@@ -169,9 +114,22 @@ Crafting will happen when all of the items in the crafting grid have 2 or more i
 
 | Slots | Slots | Slots |
 | --- | --- | --- |
-| 1 | 0 | 0 |
+| 0 | 0 | 0 |
+| 0 | 1 | 0 |
+| 0 | 0 | 0 |
+
+### WOOD DOORS
+> Works with both sides.    
+> Supports all wood types.    
+> Logs where added in 0.2.0.
+- #0 AIR
+- #1 PLANKS
+
+| Slots | Slots | Slots |
+| --- | --- | --- |
 | 1 | 1 | 0 |
-| 1 | 1 | 1 |
+| 1 | 1 | 0 |
+| 1 | 1 | 0 |
 
 ### WOOD FENCE
 > Works with both lower/upper sides.    
@@ -201,6 +159,45 @@ Crafting will happen when all of the items in the crafting grid have 2 or more i
 | 2 | 1 | 2 |
 | 2 | 1 | 2 |
 
+### WOOD LADDERS
+> Works with all slots.    
+> Logs where added in 0.3.0.
+- #0 AIR
+- #1 STICKS
+
+| Slots | Slots | Slots |
+| --- | --- | --- |
+| 1 | 0 | 1 |
+| 1 | 1 | 1 |
+| 1 | 0 | 1 |
+
+### PLANKS
+> Works with all slots.    
+> Supports all wood types.    
+> Logs where added in 0.2.0.    
+> Wood where added in 0.3.0.
+- #0 AIR
+- #1 LOG / WOOD
+
+| Slots | Slots | Slots |
+| --- | --- | --- |
+| 0 | 0 | 0 |
+| 0 | 1 | 0 |
+| 0 | 0 | 0 |
+
+### WOOD PRESSUR PLATES
+> Works with all six patterns.    
+> Supports all wood types.    
+> Logs where added in 0.2.0.
+- #0 AIR
+- #1 PLANKS
+
+| Slots | Slots | Slots |
+| --- | --- | --- |
+| 0 | 0 | 0 |
+| 0 | 0 | 0 |
+| 1 | 1 | 0 |
+
 ### WOOD SIGNS  
 > Supports all wood types.    
 > Logs where added in 0.2.0.
@@ -214,27 +211,40 @@ Crafting will happen when all of the items in the crafting grid have 2 or more i
 | 1 | 1 | 1 |
 | 0 | 2 | 0 |
 
-### SAPPLINGS
-> Works with all slots.    
-> Supports all leave/wart types.    
+### WOOD SLABS
+> Works with all rows.    
+> Supports all wood types.    
 > Logs where added in 0.2.0.
 - #0 AIR
-- #1 LEAVES / WART BLOCKS
+- #1 PLANKS
 
 | Slots | Slots | Slots |
 | --- | --- | --- |
 | 0 | 0 | 0 |
-| 0 | 1 | 0 |
 | 0 | 0 | 0 |
-
-### LADDERS
-> Works with all slots.    
-> Logs where added in 0.3.0.
-- #0 AIR
-- #1 STICKS
-
-| Slots | Slots | Slots |
-| --- | --- | --- |
-| 1 | 0 | 1 |
 | 1 | 1 | 1 |
-| 1 | 0 | 1 |
+
+### WOOD STAIRS
+> Supports all wood types.    
+> Logs where added in 0.2.0.
+- #0 AIR
+- #1 PLANKS
+
+| Slots | Slots | Slots |
+| --- | --- | --- |
+| 1 | 0 | 0 |
+| 1 | 1 | 0 |
+| 1 | 1 | 1 |
+
+### WOOD TRAPDOORS
+> Works with both lower/upper sides.    
+> Supports all wood types.    
+> Logs where added in 0.2.0.
+- #0 AIR
+- #1 PLANKS
+
+| Slots | Slots | Slots |
+| --- | --- | --- |
+| 0 | 0 | 0 |
+| 1 | 1 | 1 |
+| 1 | 1 | 1 |
