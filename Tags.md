@@ -116,6 +116,7 @@
         - forge:nwtg_automation/recipes/auto_crafting/pumpkin
         - forge:nwtg_automation/recipes/auto_crafting/sugarcane
         - forge:nwtg_automation/recipes/auto_crafting/wheat
+        - forge:nwtg_automation/recipes/auto_crafting/cocoa_beans
 
     - #### ANIMALS - (AINMAL RESOURCES)
         - forge:nwtg_automation/recipes/auto_crafting/egg
