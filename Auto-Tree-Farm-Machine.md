@@ -1,6 +1,21 @@
 # OVERVIEW
 The Auto Tree Farm Machine is a block that can harvest logs, stems, leaves, wart blocks, and shroomlights from fully grown trees, it can also accept an input on the side of the block to fill the block back up with saplings for replanting.
 
+## CRAFTING TABLE RECIPE
+> Works with all three columns.    
+> Added in 0.2.0
+- #0 AIR
+- #1 DISPENCER
+- #2 MACHINE BLOCK
+- #3 ANY AXE
+
+| SLOT | SLOT | SLOT |
+| --- | --- | --- |
+| 0 | 1 | 0 |
+| 0 | 2 | 0 |
+| 0 | 3 | 0 |
+
+
 ## TOGGLE ON/OFF
 You can toggle the block on or off by right-clicking the side of the block with the light. The light will turn red when off, or green when its on.
 
