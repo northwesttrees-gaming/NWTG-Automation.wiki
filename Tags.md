@@ -67,5 +67,7 @@
     - forge:nwtg_automation/items/hopper
     - forge:nwtg_automation/items/lever
     - forge:nwtg_automation/items/observer
+    - forge:nwtg_automation/items/paper
     - forge:nwtg_automation/items/redstone
     - forge:nwtg_automation/items/red_dye
+    - forge:nwtg_automation/items/stick
