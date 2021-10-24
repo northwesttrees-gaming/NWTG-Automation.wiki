@@ -7,6 +7,7 @@
 - [CHANGELOGS](https://northwesttrees-gaming.github.io/mods/nwtg-automation/changelogs.html)
 - [DOWNLOADS](https://northwesttrees-gaming.github.io/mods/nwtg-automation/downloads.html)
 - [GALLERY](https://northwesttrees-gaming.github.io/mods/nwtg-automation/gallery.html)
+- [PLANNED FSATURES](https://github.com/northwesttrees-gaming/NWTG-Automation/projects/2)
 - [UPCOMING](https://northwesttrees-gaming.github.io/mods/nwtg-automation/upcoming.html)
 - [WIKI](https://northwesttrees-gaming.github.io/mods/nwtg-automation/wiki.html)
 
