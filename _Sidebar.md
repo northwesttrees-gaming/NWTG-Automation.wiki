@@ -11,3 +11,4 @@
 - [WIKI](https://northwesttrees-gaming.github.io/mods/nwtg-automation/wiki.html)
 
 ## OTHER
+- [LICENSE](https://github.com/northwesttrees-gaming/NWTG-Automation/wiki/License)
