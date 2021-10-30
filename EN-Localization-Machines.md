@@ -51,6 +51,7 @@ Auto Tree Farm Machine
 * block.nwtg_automation.auto_tree_farm_machine_on  
 Auto Tree Farm Machine On
 ```
+
 # CHANGES
 #### OCT 29, 2021
 - Added "Auto Crafting Machine"
