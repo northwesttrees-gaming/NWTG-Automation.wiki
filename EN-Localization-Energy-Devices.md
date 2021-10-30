@@ -11,6 +11,9 @@ Power Hub
 * block.nwtg_automation.solar_panel  
 Solar Panel
   
+* block.nwtg_automation.solar_panel_idle  
+Solar Panel Idle
+  
 * block.nwtg_automation.solar_panel_on  
 Solar Panel On
 
@@ -29,6 +32,9 @@ Power Hub
 * block.nwtg_automation.solar_panel  
 Solar Panel
   
+* block.nwtg_automation.solar_panel_idle  
+Solar Panel Idle
+  
 * block.nwtg_automation.solar_panel_on  
 Solar Panel On
 ```
@@ -38,4 +44,5 @@ Solar Panel On
 - Added "Battery On"
 - Added "Power Hub"
 - Added "Solar Panel"
+- Added "Solar Panel Idle"
 - Added "Solar Panel On"
